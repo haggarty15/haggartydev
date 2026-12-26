@@ -35,11 +35,11 @@ jobs:
       - name: Assemble combined site
         run: |
           mkdir -p _site
-          rsync -a --exclude='.git' --exclude='.github' site-main/ _site/
+          rsync -a --exclude='.git' --exclude='.github' --exclude='.claude' site-main/ _site/
 
           if [ "${{ steps.checkout_develop.outcome }}" = "success" ]; then
             mkdir -p _site/staging
-            rsync -a --exclude='.git' --exclude='.github' --exclude='CNAME' site-develop/ _site/staging/
+            rsync -a --exclude='.git' --exclude='.github' --exclude='.claude' --exclude='CNAME' site-develop/ _site/staging/
           fi
 
       - name: Upload artifact
