@@ -821,3 +821,23 @@ code {
 @media (max-width: 480px) {
   .value-grid { grid-template-columns: 1fr; }
 }
+
+/* ===== BRAND HOME & TIPS ===== */
+a.project-card { color: inherit; }
+a.project-card .section-label { margin-bottom: 0; }
+.value-grid.three { grid-template-columns: repeat(3, 1fr); }
+.more { margin-top: 1.5rem; font-size: 0.95rem; }
+.tip-list { display: flex; flex-direction: column; gap: 1.5rem; }
+.tip { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.75rem; scroll-margin-top: 80px; }
+.tip:target { border-color: var(--accent); }
+.tip h2 { font-size: 1.25rem; line-height: 1.35; margin-bottom: 0.75rem; }
+.tip p { color: var(--muted); margin-top: 0.5rem; }
+.tip strong { color: var(--text); }
+@media (max-width: 680px) {
+  .value-grid.three { grid-template-columns: 1fr; }
+  nav { flex-direction: column; height: auto; padding: 0.75rem 1rem; gap: 0.25rem; }
+  .nav-links { gap: 1.1rem; flex-wrap: wrap; justify-content: center; }
+  .hero { padding: 3rem 1.25rem 2rem; }
+  section { padding: 2.5rem 1.25rem; }
+  .tip { scroll-margin-top: 110px; }
+}
