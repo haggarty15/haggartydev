@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Tips — Kyle Haggarty</title>
+  <meta name="description" content="Short, practical AI engineering advice you can use today." />
+  <meta property="og:title" content="AI Tips — Kyle Haggarty" />
+  <meta property="og:description" content="Short, practical AI engineering advice you can use today." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20270102" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-brand">haggarty<span>.dev</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="tips.html" class="active">AI Tips</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero" style="padding-bottom:2rem;">
+    <div class="hero-tag">Quick AI advice</div>
+    <h1>One tip, <span class="highlight">one thing to try</span></h1>
+    <p class="hero-sub">Short, practical advice for building with AI. Each one takes under a minute to read.</p>
+  </div>
+
+  <section>
+    <div class="tip-list">
+      <article class="tip" id="evals">
+        <div class="section-label">Evals</div>
+        <h2>Test your AI workflow like you test code</h2>
+        <p>Changing a prompt and eyeballing one answer tells you very little.</p>
+        <p><strong>Try this:</strong> Save 10 real inputs with what a good answer must contain. Run all 10 after every change to the prompt or model.</p>
+      </article>
+      <article class="tip" id="context">
+        <div class="section-label">Context</div>
+        <h2>Give the model less, but the right less</h2>
+        <p>Pasting in everything costs more tokens and buries the part that matters.</p>
+        <p><strong>Try this:</strong> Keep a short instructions file for the project. Link to detail and let the agent open it only when the task needs it.</p>
+      </article>
+      <article class="tip" id="checkpoints">
+        <div class="section-label">Guardrails</div>
+        <h2>Put a human before anything you cannot undo</h2>
+        <p>An agent that drafts is low risk. An agent that sends, deletes or deploys is not.</p>
+        <p><strong>Try this:</strong> List the irreversible actions and require an explicit approval step in code for each one, not just a line in the prompt.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title">Get the next one</div>
+    <div class="hero-actions">
+      <!-- Add YouTube and Instagram links here once the handles exist -->
+      <a href="https://www.linkedin.com/in/kyle-haggarty/" target="_blank" rel="noopener" class="btn btn-primary">Follow on LinkedIn ↗</a>
+      <a href="https://github.com/haggarty15" target="_blank" rel="noopener" class="btn btn-outline">GitHub ↗</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2027 Kyle Haggarty · <a href="https://haggarty.dev">haggarty.dev</a></p>
+    <p>Views are my own and not those of my employer.</p>
+  </footer>
+
+</body>
+
+</html>

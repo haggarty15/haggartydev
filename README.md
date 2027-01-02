@@ -4,7 +4,9 @@ Personal portfolio site for [haggarty.dev](https://haggarty.dev) — a sleek one
 
 ## Pages
 
-- **`index.html`** — Homepage with bio, skills, experience and CV summary
+- **`index.html`** — Brand landing page: tips, credibility, projects, follow links
+- **`tips.html`** — Short AI tips. Link a video straight to one, e.g. `haggarty.dev/tips.html#evals`
+- **`about.html`** — Work history, skills, credentials and CV
 - **`projects.html`** — Projects listing with status, description and next steps
 - **`styles.css`** — Shared dark-theme stylesheet
 
